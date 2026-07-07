@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tenzor — B2B Lead Generation Agency | Qualified Meetings, Predictably</title>
+    <meta
+      name="description"
+      content="Tenzor is a B2B lead generation agency that builds and runs your complete outbound system — cold email, LinkedIn outreach, and appointment setting. Get qualified meetings delivered to your calendar every month."
+    />
+    <meta property="og:title" content="Tenzor — B2B Lead Generation Agency" />
+    <meta property="og:description" content="Qualified meetings. Predictable pipeline. Done for you." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#07070A" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <nav class="side-nav" aria-label="Page sections">
+      <ul>
+        <li><button class="side-nav-dot active" type="button" data-target="#hero" aria-label="Hero"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#services" aria-label="Services"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#work" aria-label="How we work"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#results" aria-label="Results"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#process" aria-label="Process"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#packages" aria-label="Packages"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#testimonials" aria-label="Testimonials"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#tools" aria-label="Tools"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#faq" aria-label="FAQ"></button></li>
+        <li><button class="side-nav-dot" type="button" data-target="#contact" aria-label="Contact"></button></li>
+      </ul>
+    </nav>
+
+    <header class="nav" id="nav">
+      <div class="nav__inner container">
+        <a class="brand" href="#hero" aria-label="Tenzor home">
+          <span class="logo-mark">
+            <img src="assets/logo.svg" alt="" aria-hidden="true" />
+          </span>
+          <span class="logo-text">Tenzor</span>
+        </a>
+
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav__links" aria-label="Primary">
+          <div class="dropdown">
+            <button class="nav__link dropdown__toggle" type="button" aria-expanded="false">Services <span>▾</span></button>
+            <div class="dropdown__menu" role="menu" aria-label="Services submenu">
+              <a href="#services" role="menuitem">Cold Email Outreach</a>
+              <a href="#services" role="menuitem">LinkedIn Outreach</a>
+              <a href="#services" role="menuitem">Lead Prospecting</a>
+              <a href="#packages" role="menuitem">Full Outbound System</a>
+            </div>
+          </div>
+          <a class="nav__link" href="#work">Work</a>
+          <a class="nav__link" href="#process">Process</a>
+          <a class="nav__link" href="#results">Results</a>
+          <a class="nav__link" href="#contact">Contact</a>
+          <a class="btn btn--primary nav__cta" href="#contact">Book a call</a>
+        </nav>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <div class="mobile-menu__panel container">
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#process">Process</a>
+          <a href="#results">Results</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="btn btn--primary btn--full">Book a call</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section scene" id="hero">
+        <canvas class="hero__dots" id="heroDots" aria-hidden="true"></canvas>
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <p class="eyebrow reveal" data-reveal>B2B Lead Generation Agency</p>
+          <h1 class="hero__title reveal" data-reveal>
+            <span class="hero__line">We get you in front of</span>
+            <span class="hero__line"><em>the right people.</em></span>
+          </h1>
+          <p class="hero__body reveal" data-reveal>
+            Tenzor builds and runs your complete outbound system — qualified meetings delivered to your calendar,
+            predictably, every single month.
+          </p>
+          <div class="hero__actions reveal" data-reveal>
+            <a class="btn btn--primary" href="#contact">Book a free call →</a>
+            <a class="btn btn--text" href="#process">See how it works ↓</a>
+          </div>
+          <div class="hero__trust reveal" data-reveal>
+            <span class="trust__label">Powered by</span>
+            <span class="trust__list">Apollo · Instantly · Clay · LinkedIn · HubSpot</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee scene scene--compact" id="scene-marquee">
+        <div class="marquee__track">
+          <span>Qualified Leads</span><span class="marquee__dot">◆</span><span>Cold Email Outreach</span><span class="marquee__dot">◆</span>
+          <span>LinkedIn Campaigns</span><span class="marquee__dot">◆</span><span>Appointment Setting</span><span class="marquee__dot">◆</span>
+          <span>Lead Prospecting</span><span class="marquee__dot">◆</span><span>Outbound Systems</span><span class="marquee__dot">◆</span>
+          <span>B2B Pipeline</span><span class="marquee__dot">◆</span><span>Done-For-You Growth</span><span class="marquee__dot">◆</span>
+          <span>Qualified Leads</span><span class="marquee__dot">◆</span><span>Cold Email Outreach</span><span class="marquee__dot">◆</span>
+          <span>LinkedIn Campaigns</span><span class="marquee__dot">◆</span><span>Appointment Setting</span><span class="marquee__dot">◆</span>
+          <span>Lead Prospecting</span><span class="marquee__dot">◆</span><span>Outbound Systems</span><span class="marquee__dot">◆</span>
+          <span>B2B Pipeline</span><span class="marquee__dot">◆</span><span>Done-For-You Growth</span><span class="marquee__dot">◆</span>
+          <span>Qualified Leads</span><span class="marquee__dot">◆</span><span>Cold Email Outreach</span><span class="marquee__dot">◆</span>
+          <span>LinkedIn Campaigns</span><span class="marquee__dot">◆</span><span>Appointment Setting</span><span class="marquee__dot">◆</span>
+          <span>Lead Prospecting</span><span class="marquee__dot">◆</span><span>Outbound Systems</span><span class="marquee__dot">◆</span>
+          <span>B2B Pipeline</span><span class="marquee__dot">◆</span><span>Done-For-You Growth</span><span class="marquee__dot">◆</span>
+        </div>
+      </section>
+
+      <section class="section section--services scene" id="services">
+        <div class="container">
+          <p class="section__label reveal" data-reveal>OUR SERVICES</p>
+          <div class="section__head reveal" data-reveal>
+            <h2 class="section__title">Everything you need to fill your pipeline.</h2>
+            <p class="section__lede">
+              High-signal prospecting, sequence design, and multi-channel execution — built for teams that want qualified
+              meetings, not noise.
+            </p>
+          </div>
+          <div class="service-grid stagger-cards">
+            <article class="service-card">
+              <div class="service-card__accent"></div>
+              <p class="service-card__number">01</p>
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z" /><path d="M4 8l8 5 8-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <h3>Cold Email Outreach</h3>
+              <div class="tag-row">
+                <span>Prospect Research</span><span>Email Sequences</span><span>A/B Testing</span><span>Inbox Management</span>
+              </div>
+              <p>We build and run personalised cold email campaigns that land in inboxes, not spam folders. From ICP targeting to sequence writing to reply management — fully done for you.</p>
+              <a href="#contact" class="learn-more">Learn more →</a>
+            </article>
+            <article class="service-card">
+              <div class="service-card__accent"></div>
+              <p class="service-card__number">02</p>
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 5.5A1.5 1.5 0 1 1 6 8.5A1.5 1.5 0 1 1 6 5.5Z" /><path d="M10 8h8v10h-8z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 11h8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <h3>LinkedIn Outreach</h3>
+              <div class="tag-row">
+                <span>Connection Campaigns</span><span>DM Sequences</span><span>Profile Optimisation</span><span>Lead Tracking</span>
+              </div>
+              <p>Strategic LinkedIn outreach that starts real conversations. We target your exact decision-makers, craft messages that don't get ignored, and move prospects toward a call.</p>
+              <a href="#contact" class="learn-more">Learn more →</a>
+            </article>
+            <article class="service-card">
+              <div class="service-card__accent"></div>
+              <p class="service-card__number">03</p>
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 16l4-4 4 2 8-8" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M16 6h4v4" fill="none" stroke="currentColor" stroke-width="1.75"/></svg>
+              </div>
+              <h3>Full Outbound System</h3>
+              <div class="tag-row">
+                <span>Lead Prospecting</span><span>CRM Setup</span><span>Multi-Channel</span><span>Weekly Reporting</span>
+              </div>
+              <p>The complete outbound machine — email + LinkedIn running in parallel, a clean CRM pipeline, weekly reports, and a monthly strategy call. You just show up to close.</p>
+              <a href="#contact" class="learn-more">Learn more →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--work scene" id="work">
+        <div class="container work-layout">
+          <div class="work-layout__left">
+            <p class="section__label reveal" data-reveal>HOW WE WORK</p>
+            <h2 class="section__title reveal" data-reveal>Results-led. Systematically built.</h2>
+            <p class="section__lede reveal" data-reveal>
+              A repeatable operating system that moves from targeting to execution to compounding optimization.
+            </p>
+          </div>
+          <div class="work-layout__right stagger-steps">
+            <article class="work-item">
+              <div class="work-item__number">01 /</div>
+              <h3>Find the right people.</h3>
+              <p>We build laser-targeted ICP prospect lists from Apollo, LinkedIn, and enriched databases — verified, segmented, ready to contact. No spray and pray.</p>
+            </article>
+            <article class="work-item">
+              <div class="work-item__number">02 /</div>
+              <h3>Write copy that converts.</h3>
+              <p>Personalised email sequences and LinkedIn messages crafted around your prospect's real pain — not generic templates. Clay-powered personalisation at scale.</p>
+            </article>
+            <article class="work-item">
+              <div class="work-item__number">03 /</div>
+              <h3>Launch and run everything.</h3>
+              <p>Campaigns go live across email and LinkedIn simultaneously. We manage replies, handle objections, and move prospects toward a booked call. You stay out of it.</p>
+            </article>
+            <article class="work-item">
+              <div class="work-item__number">04 /</div>
+              <h3>Report, refine, repeat.</h3>
+              <p>Weekly Loom reports. Monthly strategy calls. Constant A/B testing. Every week we know what's working and why — and we use that to compound your results over time.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--results scene" id="results">
+        <div class="container">
+          <p class="section__label reveal" data-reveal>RESULTS</p>
+          <h2 class="section__title reveal" data-reveal>The numbers speak.</h2>
+          <div class="stats-grid" data-count-section>
+            <article class="stat-card">
+              <div class="stat-card__value" data-count-to="300">50–300+</div>
+              <div class="stat-card__underline"></div>
+              <p>Qualified leads delivered per month per client</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__value">3 Channels</div>
+              <div class="stat-card__underline"></div>
+              <p>Email + LinkedIn + calling running simultaneously</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__value">100%</div>
+              <div class="stat-card__underline"></div>
+              <p>Done-for-you — zero effort required from your team</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__value">14 Days</div>
+              <div class="stat-card__underline"></div>
+              <p>From onboarding to first campaign going live</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--process scene" id="process">
+        <div class="container process-shell">
+          <div class="process-shell__intro">
+            <p class="section__label reveal" data-reveal>PROCESS</p>
+            <h2 class="section__title reveal" data-reveal>Your pipeline in 5 steps.</h2>
+          </div>
+          <div class="process-track-wrap">
+            <div class="process-track" id="processTrack">
+              <article class="process-step">
+                <div class="process-step__bg">1</div>
+                <div class="process-step__circle">1</div>
+                <h3>Onboard</h3>
+                <p>60-min strategy call. We learn your ICP, offer, and target market inside out.</p>
+              </article>
+              <article class="process-step">
+                <div class="process-step__bg">2</div>
+                <div class="process-step__circle">2</div>
+                <h3>Build</h3>
+                <p>We source, verify, and enrich 200–500 prospects per week from Apollo + Clay.</p>
+              </article>
+              <article class="process-step">
+                <div class="process-step__bg">3</div>
+                <div class="process-step__circle">3</div>
+                <h3>Launch</h3>
+                <p>Email campaigns go live on Instantly. LinkedIn outreach begins in parallel.</p>
+              </article>
+              <article class="process-step">
+                <div class="process-step__bg">4</div>
+                <div class="process-step__circle">4</div>
+                <h3>Reply</h3>
+                <p>We manage every reply, qualify interested leads, and book meetings for you.</p>
+              </article>
+              <article class="process-step">
+                <div class="process-step__bg">5</div>
+                <div class="process-step__circle">5</div>
+                <h3>Report</h3>
+                <p>Weekly Loom reports. Monthly strategy calls. Constant optimisation.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--packages scene" id="packages">
+        <div class="container">
+          <p class="section__label reveal" data-reveal>PACKAGES</p>
+          <div class="section__head reveal" data-reveal>
+            <h2 class="section__title">Pick your growth plan.</h2>
+            <p class="section__lede">All plans run on a 3-month minimum. Everything is done for you.</p>
+          </div>
+          <div class="package-grid stagger-cards">
+            <article class="package-card">
+              <h3>Starter</h3>
+              <div class="price">$1,500<span>/month</span></div>
+              <ul>
+                <li>✓ 50 qualified leads/month</li>
+                <li>✓ Cold email outreach</li>
+                <li>✓ 3-step sequence</li>
+                <li>✓ Weekly lead list delivery</li>
+                <li>✓ Monthly report</li>
+              </ul>
+              <a class="btn btn--outline" href="#contact">Choose Starter</a>
+            </article>
+            <article class="package-card package-card--featured">
+              <span class="badge">Most popular</span>
+              <h3>Growth</h3>
+              <div class="price">$3,500<span>/month</span></div>
+              <ul>
+                <li>✓ 150 qualified leads/month</li>
+                <li>✓ Email + LinkedIn outreach</li>
+                <li>✓ A/B testing</li>
+                <li>✓ Live pipeline dashboard</li>
+                <li>✓ Bi-weekly strategy call</li>
+                <li>✓ Reply management</li>
+              </ul>
+              <a class="btn btn--primary" href="#contact">Choose Growth</a>
+            </article>
+            <article class="package-card">
+              <h3>Scale</h3>
+              <div class="price">$7,000<span>/month</span></div>
+              <ul>
+                <li>✓ 300+ qualified leads/month</li>
+                <li>✓ Email + LinkedIn + calling</li>
+                <li>✓ Appointment setting included</li>
+                <li>✓ Dedicated account manager</li>
+                <li>✓ Weekly strategy call</li>
+                <li>✓ Full CRM management</li>
+              </ul>
+              <a class="btn btn--outline" href="#contact">Choose Scale</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--testimonials scene" id="testimonials">
+        <div class="container">
+          <p class="section__label reveal" data-reveal>TESTIMONIALS</p>
+          <h2 class="section__title reveal" data-reveal>What founders say.</h2>
+          <div class="carousel" data-carousel>
+            <button class="carousel__nav carousel__nav--prev" type="button" aria-label="Previous testimonial">←</button>
+            <div class="carousel__viewport" data-carousel-viewport>
+              <article class="testimonial-card"><div class="quote-mark">&ldquo;</div><p>Before Tenzor we were completely dependent on referrals. Within 6 weeks we had 14 qualified meetings booked. The system just runs — we don't touch it.</p><span>Founder, SaaS company</span></article>
+              <article class="testimonial-card"><div class="quote-mark">&ldquo;</div><p>I was skeptical about cold email but the personalisation they do is genuinely impressive. Our reply rates are 4–5x what we were getting before.</p><span>CEO, Fintech startup</span></article>
+              <article class="testimonial-card"><div class="quote-mark">&ldquo;</div><p>We went from 0 structured outbound to a full pipeline in under 30 days. The weekly reports alone are worth the price — we finally know what's working.</p><span>MD, Real Estate firm</span></article>
+              <article class="testimonial-card"><div class="quote-mark">&ldquo;</div><p>Most agencies overpromise. Tenzor just delivers. Consistent, qualified, relevant meetings — exactly what we asked for.</p><span>Director, B2B SaaS</span></article>
+              <article class="testimonial-card"><div class="quote-mark">&ldquo;</div><p>The onboarding was thorough and they really understood our ICP. By month 2 we'd already closed a deal that 5x'd the agency cost.</p><span>Founder, Consulting firm</span></article>
+            </div>
+            <button class="carousel__nav carousel__nav--next" type="button" aria-label="Next testimonial">→</button>
+          </div>
+          <div class="carousel__dots" aria-label="Testimonial navigation"></div>
+        </div>
+      </section>
+
+      <section class="section section--tools scene" id="tools">
+        <div class="container">
+          <p class="section__label reveal" data-reveal>TOOLS</p>
+          <h2 class="section__title reveal" data-reveal>Powered by the best tools.</h2>
+          <p class="section__lede reveal" data-reveal>We use the same tech stack as the world's best outbound teams.</p>
+          <div class="tool-cloud">
+            <span>Apollo</span><span>Clay</span><span>Instantly</span><span>LinkedIn Sales Navigator</span><span>HubSpot</span>
+            <span>Hunter.io</span><span>Notion</span><span>Loom</span><span>Heyreach</span><span>Calendly</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--faq scene" id="faq">
+        <div class="container faq-layout">
+          <div>
+            <p class="section__label reveal" data-reveal>FAQ</p>
+            <h2 class="section__title reveal" data-reveal>Common questions.</h2>
+          </div>
+          <div class="faq-list">
+            <article class="faq-item">
+              <button class="faq-item__question" aria-expanded="false">How quickly can you get started?<span>+</span></button>
+              <div class="faq-item__answer"><p>Fast. Once you sign and pay, we book an onboarding call within 48 hours and campaigns go live within 14 days.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-item__question" aria-expanded="false">How many meetings can I expect per month?<span>+</span></button>
+              <div class="faq-item__answer"><p>Depends on your niche, offer strength, and package. Most clients on the Growth plan see 10–30 qualified conversations per month by month 2.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-item__question" aria-expanded="false">Do I need to do anything?<span>+</span></button>
+              <div class="faq-item__answer"><p>Almost nothing. You show up to the onboarding call, approve the email copy, and then attend the discovery calls we book. That's it.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-item__question" aria-expanded="false">What makes Tenzor different from other lead gen agencies?<span>+</span></button>
+              <div class="faq-item__answer"><p>We combine AI-powered personalisation (Clay), multi-channel outreach, and daily human management. We don't just run campaigns — we manage the full pipeline and optimise weekly.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-item__question" aria-expanded="false">What's the minimum commitment?<span>+</span></button>
+              <div class="faq-item__answer"><p>3 months. Lead gen compounds over time — results in month 2 are always better than month 1. We won't take on clients who won't commit to seeing it work.</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-item__question" aria-expanded="false">Do you work with any industry?<span>+</span></button>
+              <div class="faq-item__answer"><p>We specialise in B2B — SaaS, fintech, real estate, consulting, and professional services. If you sell B2B with a deal size above $2,000, we can almost certainly help.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--cta scene" id="contact">
+        <div class="container cta-shell">
+          <p class="section__label reveal" data-reveal>CONTACT</p>
+          <h2 class="cta-shell__title reveal" data-reveal>Ready to build a pipeline that works on autopilot?</h2>
+          <p class="cta-shell__lede reveal" data-reveal>
+            Let's talk about your ICP, your offer, and how fast we can get your first qualified meetings booked.
+          </p>
+          <a class="btn btn--primary btn--big reveal" data-reveal href="#">Book a free 15-min call →</a>
+          <p class="cta-shell__email reveal" data-reveal>Or email us directly: daivikpawar.dhp2006@gmail.com</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="#hero">
+            <span class="logo-mark"><img src="assets/logo.svg" alt="" aria-hidden="true" /></span>
+            <span class="logo-text">Tenzor</span>
+          </a>
+          <p>Qualified meetings. Predictable pipeline.</p>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <a href="#services">Cold Email</a>
+          <a href="#services">LinkedIn</a>
+          <a href="#packages">Full System</a>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <a href="#work">About</a>
+          <a href="#process">Process</a>
+          <a href="#results">Results</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <a href="mailto:daivikpawar.dhp2006@gmail.com">daivikpawar.dhp2006@gmail.com</a>
+          <a href="tel:+918591131660">+91 85911 31660</a>
+          <a href="https://linkedin.com/company/tenzor" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer__bar container">
+        <span>© 2025 Tenzor. All rights reserved.</span>
+        <a class="footer__icon" href="https://linkedin.com/company/tenzor" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5H4V20h2.5V8.5zm-1.25-5A1.5 1.5 0 1 0 5.25 6a1.5 1.5 0 0 0 0-3.5zM20 20h-2.5v-5.8c0-1.6-.6-2.7-2-2.7-1.1 0-1.8.7-2.1 1.4-.1.3-.1.7-.1 1.1V20H10.8s.1-9.8 0-10.9h2.5v1.5c.3-.6 1.3-1.5 3-1.5 2.2 0 3.7 1.4 3.7 4.3V20z"/></svg>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
